@@ -18,7 +18,7 @@ function renderDaily() {
   $("pastEventsCard").hidden = past.length === 0;
 
   const todayItems = events.filter(event => event.date === today)
-    .map(event => [event.time, event.title].join(" · "));
+    .map(event => [event.time, event.title].filter(Boolean).join(" · "));
   const agenda = groupAssignments(data.tasks, today);
   todayItems.push(...agenda.week.filter(task => task.due === today).map(task => "Due today · " + task.name));
   if (agenda.overdue.length) todayItems.push(agenda.overdue.length + " overdue assignment(s)");

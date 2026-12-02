@@ -26,18 +26,3 @@ test("agenda sorts existing records and respects a seven-day window across a yea
 test("date grouping uses the user's local calendar date", () => {
   assert.equal(study.localDateKey(new Date(2026, 0, 2, 23, 59)), "2026-01-02");
 });
-
-test("weighted grades calculate remaining work and handle all assessments being completed", () => {
-  const result = study.calculateGrade([{ mark: 80, share: 25 }, { mark: 60, share: 25 }], 75);
-  assert.equal(result.completedAverage, 70);
-  assert.equal(result.needed, 80);
-  assert.equal(study.calculateGrade([{ mark: 50, share: 100 }], 70).needed, null);
-  assert.equal(study.calculateGrade([{ mark: 0, share: 90 }], 70).needed > 100, true);
-  assert.equal(study.calculateGrade([{ mark: 100, share: 90 }], 70).needed, 0);
-});
-
-test("invalid marks and weightings are rejected", () => {
-  assert.throws(() => study.calculateGrade([{ mark: -1, share: 10 }], 70), /mark/);
-  assert.throws(() => study.calculateGrade([{ mark: 80, share: 75 }, { mark: 70, share: 30 }], 70), /100%/);
-  assert.throws(() => study.calculateGrade([{ mark: 80, share: 50 }], 110), /target/);
-});

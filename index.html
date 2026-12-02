@@ -1,11 +1,20 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>UniMate — Student life, sorted</title><meta name="theme-color" content="#151735"><style>
-:root{font-family:system-ui,-apple-system,sans-serif;color:#f7f7ff;background:#0e1025}*{box-sizing:border-box}body{margin:0}header{padding:24px 5%;background:#171936;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}h1{margin:0;font-size:26px}h2{margin:0 0 16px;font-size:22px}p,small{color:#bbc0d8}nav{display:flex;flex-wrap:wrap;gap:8px}button,.btn{background:#7868ef;border:0;color:white;padding:11px 15px;border-radius:12px;cursor:pointer;font-weight:650}nav button{background:#282b4d}nav button.active{background:#7868ef}main{max-width:1000px;margin:30px auto;padding:0 18px}.hero{background:linear-gradient(115deg,#5e4ec7,#24285e);padding:28px;border-radius:20px;margin-bottom:22px}.hero p{color:#ecebff}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.card{background:#1b1e3e;border:1px solid #363a61;padding:19px;border-radius:16px;margin-bottom:15px}.metric{font-size:29px;font-weight:750;margin:7px 0}.muted{color:#bfc3db}.row{display:flex;gap:9px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid #393b59}.row:last-child{border-bottom:0}input,select,textarea{background:#10132d;color:white;border:1px solid #505477;border-radius:10px;padding:12px;width:100%;font:inherit}form{display:grid;gap:10px;max-width:620px}label{display:grid;gap:5px;color:#d9dbef}section[hidden]{display:none}a{color:#c8bfff}footer{text-align:center;padding:30px;color:#abb0c9}.pill{background:#34385b;border-radius:20px;padding:5px 10px;font-size:12px}.danger{background:#6b3650}.notice{border-left:4px solid #a89cff;padding:10px 15px;background:#242744;border-radius:8px;margin-top:15px}.assessment{display:grid;grid-template-columns:repeat(auto-fit,minmax(115px,1fr));gap:10px;align-items:end}.study-results{white-space:pre-line}.agenda h3{margin:18px 0 0}.agenda h3:first-child{margin-top:0}button:focus-visible,input:focus-visible{outline:3px solid #c5baff}.daily-list{padding-left:1.4rem}.daily-list li{margin:8px 0}.note-text{white-space:pre-wrap;overflow-wrap:anywhere}.document-name{overflow-wrap:anywhere}.toolbar{margin:12px 0}button:disabled{cursor:default} [role=status]{min-height:1.5em}</style></head>
-<body><header><div><h1>🎓 UniMate</h1><small>Student life, sorted.</small></div><nav id="nav"><button data-tab="home" class="active">Home</button><a class="btn" href="./guide.html" style="text-decoration:none">How it works</a><button data-tab="tasks">Study</button><button data-tab="schedule">Schedule</button><button data-tab="notes">Notes</button><button data-tab="documents">Documents</button><button data-tab="grades">Grades</button><button data-tab="budget">Budget</button><button data-tab="market">Marketplace</button><button data-tab="premium">Premium</button></nav></header>
+:root{font-family:system-ui,-apple-system,sans-serif;color:#f7f7ff;background:#0e1025}*{box-sizing:border-box}body{margin:0}header{padding:24px 5%;background:#171936;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}h1{margin:0;font-size:26px}h2{margin:0 0 16px;font-size:22px}p,small{color:#bbc0d8}nav{display:flex;flex-wrap:wrap;gap:8px}button,.btn{background:#7868ef;border:0;color:white;padding:11px 15px;border-radius:12px;cursor:pointer;font-weight:650}nav button{background:#282b4d}nav button.active{background:#7868ef}main{max-width:1000px;margin:30px auto;padding:0 18px}.hero{background:linear-gradient(115deg,#5e4ec7,#24285e);padding:28px;border-radius:20px;margin-bottom:22px}.hero p{color:#ecebff}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.card{background:#1b1e3e;border:1px solid #363a61;padding:19px;border-radius:16px;margin-bottom:15px}.metric{font-size:29px;font-weight:750;margin:7px 0}.muted{color:#bfc3db}.row{display:flex;gap:9px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid #393b59}.row:last-child{border-bottom:0}input,select,textarea{background:#10132d;color:white;border:1px solid #505477;border-radius:10px;padding:12px;width:100%;font:inherit}form{display:grid;gap:10px;max-width:620px}label{display:grid;gap:5px;color:#d9dbef}section[hidden]{display:none}a{color:#c8bfff}footer{text-align:center;padding:30px;color:#abb0c9}.pill{background:#34385b;border-radius:20px;padding:5px 10px;font-size:12px}.danger{background:#6b3650}.notice{border-left:4px solid #a89cff;padding:10px 15px;background:#242744;border-radius:8px;margin-top:15px}.assessment{display:grid;grid-template-columns:repeat(auto-fit,minmax(115px,1fr));gap:10px;align-items:end}.agenda h3{margin:18px 0 0}.agenda h3:first-child{margin-top:0}button:focus-visible,input:focus-visible{outline:3px solid #c5baff}.daily-list{padding-left:1.4rem}.daily-list li{margin:8px 0}.note-text{white-space:pre-wrap;overflow-wrap:anywhere}.document-name{overflow-wrap:anywhere}.toolbar{margin:12px 0}button:disabled{cursor:default} [role=status]{min-height:1.5em}</style></head>
+<body><header><div><h1>🎓 UniMate</h1><small>Student life, sorted.</small></div><nav id="nav"><button data-tab="home" class="active">Home</button><a class="btn" href="./guide.html" style="text-decoration:none">How it works</a><button data-tab="tasks">Study</button><button data-tab="schedule">Schedule</button><button data-tab="notes">Notes</button><button data-tab="documents">Documents</button><button data-tab="budget">Budget</button><button data-tab="market">Marketplace</button><button data-tab="premium">Premium</button></nav></header>
 <main><section id="home"><div class="hero"><h2>Make student life easier.</h2><p>New here? <a href="./guide.html">Read our 3-minute getting started guide →</a></p><p>See what is due, plan your classes and keep your study materials together.</p><button data-go="tasks">Plan my week →</button></div><div class="grid"><div class="card"><small>Open tasks</small><div class="metric" id="taskCount">0</div></div><div class="card"><small>Budget remaining</small><div class="metric" id="remaining">£0.00</div></div><div class="card"><small>My listings</small><div class="metric" id="listingCount">0</div></div></div><div class="card"><h2>Today</h2><ul id="todayList" class="daily-list"></ul><button data-go="schedule">Open schedule</button></div><div class="card"><h2>Sponsored placement</h2><p>Advertiser space — no live advertisements are running.</p></div><div class="notice">This beta saves information on this device only. It has no user accounts, checkout, or verified public marketplace yet.</div></section>
 <section id="tasks" hidden><h2>Assignment planner</h2><div class="card"><form id="taskForm"><label>Task name<input name="name" maxlength="120" required placeholder="Finish marketing report"></label><label>Due date<input name="due" type="date" required></label><button>Add task</button></form></div><div class="card agenda" id="taskList"></div></section>
 <section id="schedule" hidden>
   <h2>Schedule</h2>
+  <div class="card">
+    <h3>Import a timetable</h3>
+    <p>Download an iCalendar (.ics) file from your university portal and import up to 180 days of upcoming events. Re-import to add or update events.</p>
+    <form id="calendarImport">
+      <label>Timetable file<input type="file" name="calendar" accept=".ics,text/calendar" required></label>
+      <button>Import timetable</button>
+    </form>
+    <p id="calendarStatus" role="status"></p>
+  </div>
   <div class="card">
     <form id="eventForm">
       <label>Event name<input name="title" maxlength="120" required placeholder="Economics lecture"></label>
@@ -45,34 +54,29 @@
   </div>
   <div class="card"><label>Search documents<input type="search" id="documentSearch" placeholder="Search by file name or folder"></label><div id="documentList"></div></div>
 </section>
-<section id="grades" hidden>
-  <h2>Grade calculator</h2>
+<section id="budget" hidden><h2>Budget tracker</h2><div class="card"><form id="budgetForm"><label>Monthly budget (£)<input name="limit" type="number" min="0" step=".01" required></label><button>Save budget</button></form></div><div class="grid"><div class="card"><small>Monthly budget</small><div class="metric" id="budgetTotal"></div></div><div class="card"><small>Expenses recorded</small><div class="metric" id="spent"></div></div></div><div class="card"><h2>Add expense</h2><form id="expenseForm"><label>Description<input name="name" maxlength="100" required placeholder="Groceries"></label><label>Amount (£)<input name="amount" type="number" min=".01" step=".01" required></label><button>Record expense</button></form></div><div class="card" id="expenseList"></div></section>
+<section id="market" hidden><h2>Student marketplace</h2><div class="notice">Listings are stored locally for demonstration and are not visible to other people. No payments or buyer messages are enabled.</div><div class="card"><form id="listingForm"><label>Item name<input name="name" maxlength="100" required placeholder="Used textbook"></label><label>Price (£)<input name="price" type="number" min="0" step=".01" required></label><label>Description<textarea name="description" maxlength="300" placeholder="Condition and details"></textarea></label><button>Add demo listing</button></form></div><div class="card" id="listingList"></div>
   <div class="card">
-    <p>Add your completed assessments to calculate your weighted average and the mark you need on the remaining work.</p>
-    <form id="gradeForm">
-      <label>Target module grade (%)<input name="target" type="number" min="0" max="100" step=".01" value="70" required></label>
-      <div id="assessments"></div>
-      <button type="button" id="addAssessment">Add assessment</button>
-      <button>Calculate grade</button>
+    <h3>Marketplace receipts</h3>
+    <p>Enter a bill by hand or scan a photo to suggest its total. Check the amount before saving. Use sample receipts in the trial.</p>
+    <form id="receiptForm">
+      <label>Receipt photo<input type="file" name="photo" accept="image/*"></label>
+      <button type="button" id="scanReceipt">Scan photo for total</button>
+      <label>Shop or description<input name="merchant" maxlength="120" required></label>
+      <label>Receipt date<input name="date" type="date" required></label>
+      <label>Total (£)<input name="amount" type="number" min="0" max="999999.99" step=".01" required></label>
+      <button type="submit">Save receipt</button>
     </form>
-    <p id="gradeResult" class="study-results" role="status"></p>
-    <template id="assessmentTemplate">
-      <div class="row assessment">
-        <label>Mark (%)<input name="mark" type="number" min="0" max="100" step=".01" required></label>
-        <label>Module weighting (%)<input name="share" type="number" min=".01" max="100" step=".01" required></label>
-        <button type="button" class="danger" data-remove-assessment>Remove assessment</button>
-      </div>
-    </template>
+    <p id="receiptStatus" role="status"></p>
+    <div id="receiptList"></div>
   </div>
 </section>
-<section id="budget" hidden><h2>Budget tracker</h2><div class="card"><form id="budgetForm"><label>Monthly budget (£)<input name="limit" type="number" min="0" step=".01" required></label><button>Save budget</button></form></div><div class="grid"><div class="card"><small>Monthly budget</small><div class="metric" id="budgetTotal"></div></div><div class="card"><small>Expenses recorded</small><div class="metric" id="spent"></div></div></div><div class="card"><h2>Add expense</h2><form id="expenseForm"><label>Description<input name="name" maxlength="100" required placeholder="Groceries"></label><label>Amount (£)<input name="amount" type="number" min=".01" step=".01" required></label><button>Record expense</button></form></div><div class="card" id="expenseList"></div></section>
-<section id="market" hidden><h2>Student marketplace</h2><div class="notice">Listings are stored locally for demonstration and are not visible to other people. No payments or buyer messages are enabled.</div><div class="card"><form id="listingForm"><label>Item name<input name="name" maxlength="100" required placeholder="Used textbook"></label><label>Price (£)<input name="price" type="number" min="0" step=".01" required></label><label>Description<textarea name="description" maxlength="300" placeholder="Condition and details"></textarea></label><button>Add demo listing</button></form></div><div class="card" id="listingList"></div></section>
 <section id="premium" hidden><h2>UniMate Premium</h2><div class="grid"><div class="card"><h2>Free</h2><div class="metric">£0</div><p>Tasks, budgets and demo listings.</p><span class="pill">Current beta</span></div><div class="card"><h2>Premium — planned</h2><div class="metric">£3.99/mo</div><p>Future enhanced analytics and productivity features.</p><button disabled style="opacity:.55">Payments not enabled</button></div></div><div class="card"><h2>How UniMate could earn revenue</h2><p>Premium subscriptions, clearly labelled sponsored placements, and a disclosed commission on completed marketplace transactions. These are proposals, not live payment features.</p></div></section>
-<div class="card"><h2>Your data</h2><p>Export your planner, notes, budget and demo listings as JSON. Download documents individually from Documents. Use Clear planner data to remove local planner records, and Documents to remove files.</p><button id="exportBtn">Export JSON</button> <button id="clearBtn" class="danger">Clear planner data</button></div></main><footer>UniMate prototype · No live payments · Built for student feedback</footer>
+<div class="card"><h2>Your data</h2><p>Export your planner, notes, budget, demo listings and receipt records as JSON. Download documents individually from Documents. Use Clear planner data to remove local planner records, and Documents to remove files.</p><button id="exportBtn">Export JSON</button> <button id="clearBtn" class="danger">Clear planner data</button></div></main><footer>UniMate prototype · No live payments · Built for student feedback</footer>
 <script src="./study.js"></script>
 <script>
 "use strict";
-const KEY="unimate-beta-1";let data;try{data=JSON.parse(localStorage.getItem(KEY))||{tasks:[],expenses:[],listings:[],budget:0}}catch{data={tasks:[],expenses:[],listings:[],budget:0}};for(const k of ["tasks","expenses","listings","events","notes"])if(!Array.isArray(data[k]))data[k]=[];data.budget=Number(data.budget)||0;
+const KEY="unimate-beta-1";let data;try{data=JSON.parse(localStorage.getItem(KEY))||{tasks:[],expenses:[],listings:[],budget:0}}catch{data={tasks:[],expenses:[],listings:[],budget:0}};for(const k of ["tasks","expenses","listings","events","notes","receipts"])if(!Array.isArray(data[k]))data[k]=[];data.budget=Number(data.budget)||0;
 const $=id=>document.getElementById(id),money=n=>"£"+Number(n||0).toFixed(2),save=()=>{localStorage.setItem(KEY,JSON.stringify(data));render();renderDaily()},escape=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])),id=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
 function listRows(target, items, format) {
   return items.map(item => '<div class="row"><div>' + format(item) +
@@ -112,47 +116,6 @@ $("budgetForm").onsubmit=e=>{e.preventDefault();data.budget=Number(new FormData(
 $("expenseForm").onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);data.expenses.push({id:id(),name:f.get("name"),amount:Number(f.get("amount"))});e.target.reset();save()};
 $("listingForm").onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);data.listings.push({id:id(),name:f.get("name"),price:Number(f.get("price")),description:f.get("description")});e.target.reset();save()};
 $("exportBtn").onclick=()=>{const blob=new Blob([JSON.stringify(data,null,2)],{type:"application/json"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="unimate-backup.json";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
-const gradeResult = $("gradeResult");
-$("addAssessment").onclick = () => {
-  const row = $("assessmentTemplate").content.cloneNode(true);
-  const firstInput = row.querySelector("input");
-  $("assessments").append(row);
-  firstInput.focus();
-  gradeResult.textContent = "";
-};
-$("assessments").onclick = event => {
-  const remove = event.target.closest("[data-remove-assessment]");
-  if (remove) {
-    remove.closest(".assessment").remove();
-    $("addAssessment").focus();
-    gradeResult.textContent = "";
-  }
-};
-$("gradeForm").oninput = () => { gradeResult.textContent = ""; };
-$("gradeForm").onsubmit = event => {
-  event.preventDefault();
-  const form = new FormData(event.currentTarget);
-  const shares = form.getAll("share");
-  if (!shares.length) {
-    gradeResult.textContent = "Add at least one completed assessment.";
-    return;
-  }
-  const assessments = form.getAll("mark").map((mark, index) => ({
-    mark: Number(mark),
-    share: Number(shares[index]),
-  }));
-  const target = Number(form.get("target"));
-  try {
-    const { earned, completedAverage, needed } = calculateGrade(assessments, target);
-    const average = "Weighted average on completed work " + completedAverage.toFixed(2) + "%.";
-    const outcome = needed === null ? "Final module grade " + earned.toFixed(2) + "%."
-      : needed > 100 + 1e-9 ? "The target is above the maximum possible grade."
-      : "Average needed on remaining work " + Math.min(100, needed).toFixed(2) + "%.";
-    gradeResult.textContent = average + "\n" + outcome;
-  } catch (error) {
-    gradeResult.textContent = error.message;
-  }
-};
 $("clearBtn").onclick=()=>{if(confirm("Delete all UniMate planner records on this device?")){localStorage.removeItem(KEY);location.reload()}};
 render();
-</script><script src="./daily.js"></script><script src="./documents.js"></script></body></html>
+</script><script src="./daily.js"></script><script src="./documents.js"></script><script src="./vendor/ical-2.2.1.js"></script><script src="./calendar.js"></script><script src="./receipts.js"></script></body></html>
